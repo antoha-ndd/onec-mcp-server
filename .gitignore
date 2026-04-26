@@ -1,0 +1,12 @@
+.cursor/
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+tmp_*
+create_opening_balances.js
+export-yandex-tracker-all-issues.ps1
+onec-mcp-server.log
+profiles.json
